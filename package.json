@@ -1,5 +1,5 @@
 {
-  "name": "@kazuph/mcp-browser-tabs",
+  "name": "@iflow-mcp/mcp-browser-tabs",
   "version": "1.2.1",
   "description": "MCP server for retrieving Chrome browser tabs information",
   "main": "dist/index.js",
